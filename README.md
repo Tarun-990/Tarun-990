@@ -74,7 +74,7 @@ OPEN_TO  = "SDE, ML, AI roles"
 
 | Domain | Proficiency | Details |
 |---|---|---|
-| Data Structures & Algorithms | Advanced | 300+ LeetCode problems solved, daily streak, C++ |
+| Data Structures & Algorithms | Advanced | 450+ LeetCode problems solved, daily streak, C++ |
 | Machine Learning | Intermediate–Advanced | XGBoost, Scikit-learn, model building & evaluation |
 | Multi-Agent AI Systems | Intermediate | LangGraph orchestration, LLM tool-calling (Groq/LLaMA 3) |
 | Backend Development | Intermediate | FastAPI (SSE streaming), Flask, SQLAlchemy |
@@ -129,20 +129,6 @@ A machine learning model that predicts loan approval outcomes, wrapped in an int
 
 ---
 
-### `$ cat achievements.log`
-
-<div align="center">
-
-| Achievement | Detail |
-|:---|:---|
-| 🏆 Amazon ML Summer School 2026 | Selected participant (cleared selection test) |
-| 🚀 Smart India Hackathon 2025 | Participant |
-| 🎨 Adobe India Hackathon | Participant |
-| 💻 LeetCode | 300+ problems solved, daily submission streak |
-
-</div>
-
----
 
 ### `$ cat education.md`
 
@@ -178,25 +164,8 @@ A machine learning model that predicts loan approval outcomes, wrapped in an int
 
 ---
 
-### `$ ./show-trophies --cols=7`
 
-<div align="center">
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=Tarun-990&row=1&column=7&bg_color=0D1117&title_color=FFB000&icon_color=FFB000&text_color=E6EDF3&border_radius=10)
-
-</div>
-
----
-
-### `$ ./plot-activity.sh`
-
-<div align="center">
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Tarun-990&bg_color=0D1117&color=FFB000&line=FFB000&point=E6EDF3&area=true&hide_border=true)
-
-</div>
-
----
 
 ### `$ ./generate-summary-cards.sh`
 
